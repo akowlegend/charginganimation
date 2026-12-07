@@ -15,7 +15,8 @@
         </activity>
         <activity android:name=".ChargeActivity" android:exported="false"
             android:launchMode="singleTask" android:taskAffinity=""
-            android:excludeFromRecents="true" android:showWhenLocked="true" android:turnScreenOn="true"/>
+            android:excludeFromRecents="true" android:showWhenLocked="true" android:turnScreenOn="true"
+            android:theme="@android:style/Theme.Wallpaper.NoTitleBar.Fullscreen"/>
         <service android:name=".ChargeService" android:exported="false"/>
         <receiver android:name=".BootReceiver" android:exported="true">
             <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/></intent-filter>
